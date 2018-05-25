@@ -18,20 +18,6 @@ UBQ (Ubiq)
 ZEC (Zcash)
 ```
 
-
-
-## Running the tests
-
-The test are written for Jasmine, prior to running the test install Jasmine globally on your system.
-```
-npm install -g jasmine
-```
-All the test are located under the spec/ folder.
-To run the tests simply run
-```
-jasmine *
-```
-
 ## Deployment
 
 For dev purposes I suggest installing Nodemon to run the app as this will restart itself automatically when there is a change.
